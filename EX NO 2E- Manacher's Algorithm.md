@@ -1,6 +1,6 @@
 
 # EX 2E Pattern Matching using KMP Algorithm.
-## DATE: 30-08-2025
+## DATE: 24-08-2026
 ## AIM:
 To write a Java program for the following constraints.
 Longest Palindromic Substring
@@ -69,6 +69,6 @@ The program successfully implemented and the expected output is verified.
 
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
