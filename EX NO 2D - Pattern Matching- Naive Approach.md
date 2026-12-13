@@ -1,6 +1,6 @@
 
 # EX 2D Pattern Matching using Naive Approach.
-## DATE: 30-08-2025
+## DATE: 21-08-2026
 ## AIM:
 To write a Java program to for given constraints.
 Given text string with length n and a pattern with length m, the task is to prints all occurrences of pattern in text.
@@ -65,6 +65,6 @@ public class NaivePatternSearch {
 The program successfully implemented and the expected output is verified.
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
