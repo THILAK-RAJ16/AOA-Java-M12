@@ -1,6 +1,6 @@
 
 # EX 1C Job Sequencing using Greedy Approach
-## DATE: 21-08-2025
+## DATE: 20-08-2026
 ## AIM:
 You're given N jobs, each with:
 
@@ -87,6 +87,6 @@ public class JobScheduling {
 The program successfully implemented and the expected output is verified.
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
